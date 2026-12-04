@@ -1,6 +1,6 @@
 {
   "provider": "OpenAI",
-  "lastUpdated": "2026-12-02T23:30:42.828Z",
+  "lastUpdated": "2026-12-04T02:39:10.465Z",
   "models": [
     {
       "name": "gpt-5.6-cyber",
